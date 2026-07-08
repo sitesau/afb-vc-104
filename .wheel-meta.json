@@ -1,0 +1,22 @@
+{
+  "wheel_id": 89,
+  "slug": "afb-vc-104",
+  "project": "adelaide-finance-broker-how-to-choose-av-104",
+  "parent_t1_ref": "afb-vc-001",
+  "node_role": "feeder",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "adelaide finance broker how to choose",
+  "intended_url": "https://sitesau.github.io/afb-vc-104/",
+  "links": [
+    {
+      "target_url": "https://adelaide-finance-broker-av-150.onrender.com/",
+      "anchor": "adelaide finance broker",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://adelaide-finance-broker-av-150.onrender.com/",
+      "anchor": "adelaide finance broker",
+      "rel": "follow"
+    }
+  ]
+}
